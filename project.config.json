@@ -1,0 +1,14 @@
+{
+  "description": "voice-video-transcriber",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "postcss": true,
+    "minified": true,
+    "uglifyFileName": false
+  },
+  "compileType": "miniprogram",
+  "appid": "wx147284ce5cb23498",
+  "projectname": "wxxcx",
+  "condition": {}
+}

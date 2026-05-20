@@ -1,0 +1,10 @@
+backend/data/
+backend/vendor/
+backend/__pycache__/
+miniprogram/
+repo-git/
+project.private.config.json
+*.pyc
+*.log
+.DS_Store
+node_modules/
